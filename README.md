@@ -47,6 +47,6 @@ Here's the collection of _relevant_ course code I completed while studying at Mi
 | Spring 2025 | COMP SCI 5700     | Bioinformatics                                | [Homework](https://github.com/evaneliasyoung/mst-cs5700-ss25)                       | A     |
 | Fall 2025   | STAT 5001         | Causal Data Science                           | [Homework and a Group Project](https://github.com/evaneliasyoung/mst-stat5001-fs25) | A     |
 | Fall 2025   | SYS ENG 6412      | Mathematical Programming                      | [Homework](https://github.com/evaneliasyoung/mst-syseng6412-fs25)                   | A     |
-| Spring 2026 | COMP SCI 6605     | Advanced Network Security                     | [In progress](https://github.com/evaneliasyoung/mst-cs6605-ss26)                    | IP    |
+| Spring 2026 | COMP SCI 6605     | Advanced Network Security                     | [Homework](https://github.com/evaneliasyoung/mst-cs6605-ss26)                       | A     |
 
 [^1]: Course contributes to both degrees through the Graduate Track Pathway.
